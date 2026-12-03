@@ -519,6 +519,7 @@ html,body{overflow-x:clip}
 
 
     /* Per-recipe jewel-tone accents */
+    #recipe-pistachio-tiramisu { --accent:#556b2f; --accent-soft:#eef3dd; }
     #recipe-saffron-tea-cake { --accent:#a06a00; --accent-soft:#f8eed3; }
     #recipe-eggless-nutella-banana-bread { --accent:#7a4a21; --accent-soft:#f7ecdc; }
     #recipe-eggless-banana-chocolate-brownie { --accent:#2e1a0e; --accent-soft:#f3e7dc; }
@@ -805,6 +806,12 @@ html,body{overflow-x:clip}
       </figure>
       <div class="recipe-grid" aria-label="All recipes">
         <figure class="recipe-card reveal">
+          <div class="recipe-image"><img src="assets/images/recipe-pistachio-tiramisu.jpg" alt="Eggless pistachio tiramisu — square glass dish of layered pale-green pistachio cream and coffee-soaked sponge fingers, top dusted with cocoa and scattered with chopped toasted pistachios"></div>
+          <figcaption><small>Pistachio &middot; Coffee &middot; Tiramisu &middot; Developed recipe</small><h3>Eggless Pistachio Tiramisu</h3><span class="read-label">Read full recipe</span></figcaption>
+          <button class="recipe-hit" type="button" data-recipe="recipe-pistachio-tiramisu" aria-haspopup="dialog"><span class="sr-only">Open the Eggless Pistachio Tiramisu recipe</span></button>
+        </figure>
+
+        <figure class="recipe-card reveal">
           <div class="recipe-image"><img src="assets/images/recipe-saffron-tea-cake.jpg" alt="Eggless saffron tea cake — golden loaf with pale-gold saffron glaze dripping down the sides, topped with chopped green pistachios and red saffron threads"></div>
           <figcaption><small>Saffron &middot; Pistachio &middot; Tea cake &middot; Developed recipe</small><h3>Eggless Saffron Tea Cake</h3><span class="read-label">Read full recipe</span></figcaption>
           <button class="recipe-hit" type="button" data-recipe="recipe-saffron-tea-cake" aria-haspopup="dialog"><span class="sr-only">Open the Eggless Saffron Tea Cake recipe</span></button>
@@ -1001,6 +1008,11 @@ html,body{overflow-x:clip}
           </div>
           <div class="recipe-archive-grid">
             <article class="archive-recipe">
+              <img src="assets/images/recipe-pistachio-tiramisu.jpg" alt="Eggless pistachio tiramisu — square glass dish of layered pale-green pistachio cream and coffee-soaked sponge fingers, top dusted with cocoa and scattered with chopped toasted pistachios">
+              <div class="archive-recipe-copy"><small>Pistachio &middot; Coffee &middot; Tiramisu &middot; Developed recipe</small><h3>Eggless Pistachio Tiramisu</h3><span>Read full recipe</span></div>
+              <button class="recipe-hit" type="button" data-recipe="recipe-pistachio-tiramisu"><span class="sr-only">Open the Eggless Pistachio Tiramisu recipe</span></button>
+            </article>
+            <article class="archive-recipe">
               <img src="assets/images/recipe-saffron-tea-cake.jpg" alt="Eggless saffron tea cake — golden loaf with pale-gold saffron glaze dripping down the sides, topped with chopped green pistachios and red saffron threads">
               <div class="archive-recipe-copy"><small>Saffron &middot; Pistachio &middot; Tea cake &middot; Developed recipe</small><h3>Eggless Saffron Tea Cake</h3><span>Read full recipe</span></div>
               <button class="recipe-hit" type="button" data-recipe="recipe-saffron-tea-cake"><span class="sr-only">Open the Eggless Saffron Tea Cake recipe</span></button>
@@ -1189,6 +1201,84 @@ html,body{overflow-x:clip}
         <div id="recipeReaderContent"></div>
       </div>
     </dialog>
+    <template id="recipe-template-recipe-pistachio-tiramisu">
+      <article class="recipe-page">
+        <header class="recipe-page-hero">
+          <div><small>Eggless &middot; Pistachio &middot; Coffee &middot; Tiramisu</small><h2>Eggless Pistachio Tiramisu</h2><p>Silky pistachio cream layered with espresso-soaked sponge fingers, finished with cocoa and toasted pistachios.</p></div>
+        </header>
+        <div class="recipe-sheet" id="recipe-pistachio-tiramisu">
+<div class="rkicker">New recipe</div>
+<h3>Eggless Pistachio Tiramisu</h3>
+<p class="rtag">This dessert is completely eggless. Pour the espresso over the fingers slowly and evenly &mdash; every finger should be wet, but never let coffee pool in the dish. Chill it well; the flavours need the time.</p>
+<p><strong>Developed recipe &mdash; not yet test-baked.</strong></p>
+<div class="recipe-spec">
+<div><strong>Yield</strong>Serves 6, 20 &times; 20 cm dish</div>
+<div><strong>Chill</strong>6 hours or overnight</div>
+<div><strong>Bake time</strong>18&ndash;20 minutes (sponge fingers)</div>
+<div><strong>Skill level</strong>Confident beginner</div>
+</div>
+<h4>Ingredients &mdash; sponge fingers</h4>
+<table class="ing-table">
+<tr><td>Plain flour</td><td>120 g</td></tr>
+<tr><td>Caster sugar</td><td>80 g</td></tr>
+<tr><td>Baking powder</td><td>4 g</td></tr>
+<tr><td>Baking soda</td><td>1 g</td></tr>
+<tr><td>Fine salt</td><td>1 g</td></tr>
+<tr><td>Thick yoghurt</td><td>100 g</td></tr>
+<tr><td>Whole milk</td><td>60 ml</td></tr>
+<tr><td>Neutral oil</td><td>30 ml</td></tr>
+<tr><td>Vanilla extract</td><td>4 g</td></tr>
+</table>
+<h4>Ingredients &mdash; pistachio cream</h4>
+<table class="ing-table">
+<tr><td>Mascarpone</td><td>250 g</td></tr>
+<tr><td>Heavy cream, cold</td><td>200 g</td></tr>
+<tr><td>Pistachio paste</td><td>120 g</td></tr>
+<tr><td>Icing sugar</td><td>40 g</td></tr>
+<tr><td>Vanilla extract</td><td>3 g</td></tr>
+<tr><td>Fine salt, a pinch</td><td>To taste</td></tr>
+</table>
+<h4>Ingredients &mdash; coffee soak</h4>
+<table class="ing-table">
+<tr><td>Espresso, cooled</td><td>200 ml</td></tr>
+<tr><td>Sugar</td><td>15 g</td></tr>
+</table>
+<h4>To finish</h4>
+<table class="ing-table">
+<tr><td>Cocoa powder</td><td>To dust</td></tr>
+<tr><td>Pistachios, toasted and chopped</td><td>To scatter</td></tr>
+</table>
+<h4>Method</h4>
+<ol>
+<li><strong>Bake the sponge fingers.</strong> Heat the oven to 170&deg;C conventional or 160&deg;C fan. Line a tray with baking parchment. Whisk together the flour, baking powder, baking soda and salt. In a separate bowl, whisk the yoghurt, milk, oil, vanilla and caster sugar until smooth. Fold the dry mixture into the wet until just combined. Spread the batter evenly over the lined tray. Bake for 18&ndash;20 minutes until lightly golden and springy to the touch. Cool completely, then cut into fingers to fit the dish.</li>
+<li><strong>Make the coffee soak.</strong> Stir the sugar into the cooled espresso until dissolved. Set aside.</li>
+<li><strong>Make the pistachio cream.</strong> Whisk the mascarpone, pistachio paste, icing sugar, vanilla and salt until smooth. Whip the cold heavy cream to soft peaks, then fold it into the pistachio base until silky and pale green. Do not over-whip &mdash; the cream should hold soft folds, not stand stiff.</li>
+<li><strong>First layer.</strong> Lay half the sponge fingers in the dish in a snug single layer, trimming to fit. Pour half the espresso (100 ml) slowly and evenly over them until every finger is wet &mdash; no finger left dry, but never let coffee pool in the dish. Spread half the pistachio cream over the top.</li>
+<li><strong>Second layer.</strong> Lay the remaining fingers over the cream. Pour the remaining espresso slowly and evenly until every finger is wet. Spread the remaining cream over the top and smooth it flat.</li>
+<li><strong>Chill.</strong> Cover and chill for 6 hours or overnight. The flavours need the time &mdash; do not shorten it.</li>
+<li><strong>Finish and serve.</strong> Just before serving, dust the top generously with cocoa through a fine sieve and scatter chopped toasted pistachios. Cut with a sharp knife, wiping it clean between slices, and lift portions onto small plates.</li>
+</ol>
+<h4>Professional pastry notes</h4>
+<ul>
+<li><strong>Whip to soft peaks only:</strong> over-whipped cream turns the pistachio cream grainy and heavy.</li>
+<li><strong>Pour, do not dip:</strong> dipping soaks the fingers unevenly; a slow, even pour wets every finger the same.</li>
+<li><strong>Stop the pour before pooling:</strong> pooled coffee makes the bottom layer soggy.</li>
+<li><strong>Chill the full 6 hours:</strong> the cream needs time to set and the coffee needs time to settle into the fingers.</li>
+<li><strong>Dust just before serving:</strong> cocoa left on overnight darkens and dampens.</li>
+<li><strong>Use real pistachio paste:</strong> sweetened pistachio spread changes the balance; unsweetened paste keeps the cream pale green and nutty, not sugary.</li>
+</ul>
+<h4>Storage and serving</h4>
+<ul>
+<li>Keep covered in the fridge for up to 3 days. The flavour improves on day two.</li>
+<li>Do not freeze &mdash; the cream and mascarpone split on thawing.</li>
+<li><strong>Allergen note:</strong> contains wheat/gluten, dairy and pistachios (tree nuts). Check ingredient labels for cross-contact if serving anyone with an allergy.</li>
+</ul>
+<p class="rsign">Curly Chef standard: eggless &middot; pistachio &middot; espresso</p>
+<p style="margin-top:16px"><a class="button secondary" href="assets/recipes/pistachio-tiramisu.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+</div>
+      </article>
+    </template>
+
     <template id="recipe-template-recipe-saffron-tea-cake">
       <article class="recipe-page">
         <header class="recipe-page-hero">
