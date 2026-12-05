@@ -680,24 +680,31 @@ html,body{overflow-x:clip}
           <div><strong>Read the first ten pages</strong><span>A free look inside the book — the actual layout, writing and opening pages.</span></div>
           <button class="sample-open-button" id="sampleOpen" type="button">Read sample here</button>
         </aside>
-        <div class="next-book">
-          <small>Next volume · In development</small>
-          <h3>The Oven Doesn’t Lie</h3>
-          <p>A philosophy of baking about judgement, discipline and what the craft teaches when we stop treating the oven as a mystery.</p>
-          <form class="notify-form" id="bookNotifyForm" action="https://api.web3forms.com/submit" method="post" novalidate>
-            <input type="hidden" name="access_key" value="5749423c-d09c-4f48-922c-605d85f4ea6a">
-            <input type="hidden" name="subject" value="Book 2 notification request">
-            <input type="hidden" name="from_name" value="The Curly Chef website">
-            <label>First name<input type="text" name="name" autocomplete="given-name" required></label>
-            <label>Email address<input type="email" name="email" autocomplete="email" inputmode="email" required></label>
-            <button class="button secondary" type="submit">Notify by email</button>
-            <p class="notify-note">Be first to hear when Book 2 is ready. No regular newsletter.</p>
-            <p class="notify-status" id="bookNotifyStatus" role="status" aria-live="polite" hidden></p>
-          </form>
-        </div>
       </div>
       <div class="book-visual reveal" aria-hidden="true">
         <img class="book-cover" src="assets/images/img-01.jpg" alt="">
+      </div>
+    </section>
+
+    <section class="feature book" id="book2">
+      <div class="feature-copy reveal">
+        <p class="eyebrow">02 · The book</p>
+        <h2>The Oven Doesn’t Lie</h2>
+        <p>A philosophy of baking about judgement, discipline and what the craft teaches when we stop treating the oven as a mystery.</p>
+        <div class="meta"><span>328 pages</span><span>30 chapters</span><span>Philosophy of baking</span></div>
+        <div class="button-row" aria-label="Buy or preview The Oven Doesn’t Lie">
+          <a class="button" href="https://amazon.com/dp/B0HTVQZXTC" target="_blank" rel="noopener">Paperback <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+          <a class="button secondary" href="https://amazon.com/dp/B0HTVVTDZF" target="_blank" rel="noopener">Kindle</a>
+          <a class="button secondary" href="https://rzp.io/rzp/kW4BrJRX" target="_blank" rel="noopener">PDF ebook · India</a>
+        </div>
+        <aside class="sample-callout" aria-label="Free book sample">
+          <span class="sample-mark" aria-hidden="true">10</span>
+          <div><strong>Read the first ten pages</strong><span>A free look inside the book — the actual layout, writing and opening pages.</span></div>
+          <button class="sample-open-button" id="book2SampleOpen" type="button">Read sample here</button>
+        </aside>
+      </div>
+      <div class="book-visual reveal" aria-hidden="true">
+        <img class="book-cover" src="assets/images/the-oven-doesnt-lie-cover.jpg" alt="">
       </div>
     </section>
 
@@ -729,6 +736,21 @@ html,body{overflow-x:clip}
           <button id="sampleNext" type="button">Next</button>
         </nav>
       </div>
+    <dialog class="sample-reader" id="book2SampleReader" aria-label="The Oven Doesn’t Lie sample reader">
+      <div class="sample-reader-shell">
+        <header class="sample-reader-head">
+          <p>The Oven Doesn’t Lie · Preview</p>
+          <button class="sample-close" id="book2SampleClose" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg> Close</button>
+        </header>
+        <div class="sample-page-stage"><img id="book2SamplePage" src="assets/book2-sample/page-01.jpg" alt="Book sample page 1 of 10"></div>
+        <nav class="sample-controls" aria-label="Sample page controls">
+          <button id="book2SamplePrev" type="button">Previous</button>
+          <span class="sample-counter" id="book2SampleCounter">Page 1 of 10</span>
+          <button id="book2SampleNext" type="button">Next</button>
+        </nav>
+      </div>
+    </dialog>
+
     </dialog>
 
     <section class="feature classes" id="classes">
@@ -4234,6 +4256,51 @@ html,body{overflow-x:clip}
       });
     }
     showSamplePage(0);
+
+    var book2SampleReader = document.getElementById('book2SampleReader');
+    var book2SampleOpen = document.getElementById('book2SampleOpen');
+    var book2SampleClose = document.getElementById('book2SampleClose');
+    var book2SamplePage = document.getElementById('book2SamplePage');
+    var book2SamplePrev = document.getElementById('book2SamplePrev');
+    var book2SampleNext = document.getElementById('book2SampleNext');
+    var book2SampleCounter = document.getElementById('book2SampleCounter');
+    var book2SampleIndex = 0;
+    var book2SamplePages = ['01','02','03','04','05','06','07','08','09','10'];
+
+    function showBook2SamplePage(index){
+      book2SampleIndex = Math.max(0, Math.min(book2SamplePages.length - 1, index));
+      if(book2SamplePage){
+        book2SamplePage.src = 'assets/book2-sample/page-' + book2SamplePages[book2SampleIndex] + '.jpg';
+        book2SamplePage.alt = 'Book sample page ' + (book2SampleIndex + 1) + ' of ' + book2SamplePages.length;
+      }
+      if(book2SampleCounter) book2SampleCounter.textContent = 'Page ' + (book2SampleIndex + 1) + ' of ' + book2SamplePages.length;
+      if(book2SamplePrev) book2SamplePrev.disabled = book2SampleIndex === 0;
+      if(book2SampleNext) book2SampleNext.disabled = book2SampleIndex === book2SamplePages.length - 1;
+      var nextIndex = book2SampleIndex + 1;
+      if(nextIndex < book2SamplePages.length){
+        var preload = new Image();
+        preload.src = 'assets/book2-sample/page-' + book2SamplePages[nextIndex] + '.jpg';
+      }
+    }
+    if(book2SampleOpen && book2SampleReader){
+      book2SampleOpen.addEventListener('click', function(){
+        showBook2SamplePage(0);
+        document.body.classList.add('sample-open-state');
+        book2SampleReader.showModal();
+        if(book2SampleClose) book2SampleClose.focus();
+      });
+    }
+    if(book2SampleClose && book2SampleReader) book2SampleClose.addEventListener('click', function(){ book2SampleReader.close(); });
+    if(book2SamplePrev) book2SamplePrev.addEventListener('click', function(){ showBook2SamplePage(book2SampleIndex - 1); });
+    if(book2SampleNext) book2SampleNext.addEventListener('click', function(){ showBook2SamplePage(book2SampleIndex + 1); });
+    if(book2SampleReader){
+      book2SampleReader.addEventListener('click', function(event){ if(event.target === book2SampleReader) book2SampleReader.close(); });
+      book2SampleReader.addEventListener('close', function(){
+        document.body.classList.remove('sample-open-state');
+        if(book2SampleOpen) book2SampleOpen.focus();
+      });
+    }
+    showBook2SamplePage(0);
 
     if(bookNotifyForm && bookNotifyStatus){
       bookNotifyForm.addEventListener('submit', function(event){
