@@ -519,6 +519,7 @@ html,body{overflow-x:clip}
 
 
     /* Per-recipe jewel-tone accents */
+    #recipe-ganache-hot-chocolate { --accent:#4a2410; --accent-soft:#f3e4d8; }
     #recipe-eggless-red-velvet-brownies-cream-cheese-swirl { --accent:#7a1220; --accent-soft:#f7e3e6; }
     #recipe-eggless-white-chocolate-cranberry-christmas-fudge { --accent:#8a2438; --accent-soft:#fbe9ec; }
     #recipe-eggless-lotus-biscoff-truffles { --accent:#6b3a17; --accent-soft:#f8ecd9; }
@@ -836,6 +837,12 @@ html,body{overflow-x:clip}
       </figure>
       <div class="recipe-grid" aria-label="All recipes">
         <figure class="recipe-card reveal">
+          <div class="recipe-image"><img src="assets/images/recipe-ganache-hot-chocolate.jpg" alt="Ganache hot chocolate — a thick silk ribbon pouring from a spoon into a matte black mug on a dark slate board, gentle steam rising"></div>
+          <figcaption><small>Eggless &middot; Hot Chocolate &middot; Ganache &middot; Developed recipe</small><h3>Ganache Hot Chocolate</h3><span class="read-label">Read full recipe</span></figcaption>
+          <button class="recipe-hit" type="button" data-recipe="recipe-ganache-hot-chocolate" aria-haspopup="dialog"><span class="sr-only">Open the Ganache Hot Chocolate recipe</span></button>
+        </figure>
+
+        <figure class="recipe-card reveal">
           <div class="recipe-image"><img src="assets/images/recipe-eggless-red-velvet-brownies-cream-cheese-swirl.jpg" alt="Eggless red velvet brownie with cream cheese swirl — a lifted square showing deep red crumb and white swirl, held in a black-gloved hand over the marbled slab on a dark slate board"></div>
           <figcaption><small>Eggless &middot; Brownies &middot; Cream Cheese Swirl &middot; Developed recipe</small><h3>Eggless Red Velvet Brownies &mdash; Cream Cheese Swirl</h3><span class="read-label">Read full recipe</span></figcaption>
           <button class="recipe-hit" type="button" data-recipe="recipe-eggless-red-velvet-brownies-cream-cheese-swirl" aria-haspopup="dialog"><span class="sr-only">Open the Eggless Red Velvet Brownies &mdash; Cream Cheese Swirl recipe</span></button>
@@ -1082,6 +1089,11 @@ html,body{overflow-x:clip}
           </div>
           <div class="recipe-archive-grid">
             <article class="archive-recipe">
+              <img src="assets/images/recipe-ganache-hot-chocolate.jpg" alt="Ganache hot chocolate — a thick silk ribbon pouring from a spoon into a matte black mug on a dark slate board, gentle steam rising">
+              <div class="archive-recipe-copy"><small>Eggless &middot; Hot Chocolate &middot; Ganache &middot; Developed recipe</small><h3>Ganache Hot Chocolate</h3><span>Read full recipe</span></div>
+              <button class="recipe-hit" type="button" data-recipe="recipe-ganache-hot-chocolate"><span class="sr-only">Open the Ganache Hot Chocolate recipe</span></button>
+            </article>
+            <article class="archive-recipe">
               <img src="assets/images/recipe-eggless-red-velvet-brownies-cream-cheese-swirl.jpg" alt="Eggless red velvet brownie with cream cheese swirl — a lifted square showing deep red crumb and white swirl, held in a black-gloved hand over the marbled slab on a dark slate board">
               <div class="archive-recipe-copy"><small>Eggless &middot; Brownies &middot; Cream Cheese Swirl &middot; Developed recipe</small><h3>Eggless Red Velvet Brownies &mdash; Cream Cheese Swirl</h3><span>Read full recipe</span></div>
               <button class="recipe-hit" type="button" data-recipe="recipe-eggless-red-velvet-brownies-cream-cheese-swirl"><span class="sr-only">Open the Eggless Red Velvet Brownies &mdash; Cream Cheese Swirl recipe</span></button>
@@ -1315,6 +1327,69 @@ html,body{overflow-x:clip}
         <div id="recipeReaderContent"></div>
       </div>
     </dialog>
+    <template id="recipe-template-recipe-ganache-hot-chocolate">
+      <article class="recipe-page">
+        <header class="recipe-page-hero">
+          <div><small>Eggless &middot; Hot Chocolate &middot; Ganache</small><h2>Ganache Hot Chocolate</h2><p>The mix itself is ganache. Scoop it. Add hot milk. Done.</p></div>
+        </header>
+        <div class="recipe-sheet" id="recipe-ganache-hot-chocolate">
+<div class="rkicker">New recipe</div>
+<h3>Ganache Hot Chocolate</h3>
+<p class="rtag">This hot chocolate is completely eggless. The mix is not a powder &mdash; it is a soft ganache paste in a jar. Scoop it, add hot milk, and it pours like silk.</p>
+<p><strong>Developed recipe &mdash; not yet test-baked.</strong></p>
+<div class="recipe-spec">
+<div><strong>Yield</strong>720 g paste, 8 cups</div>
+<div><strong>Per cup</strong>90 g paste + 180 ml hot milk</div>
+<div><strong>Cool</strong>30 minutes before jarring</div>
+<div><strong>Skill level</strong>Easy</div>
+</div>
+<h4>Ingredients</h4>
+<p><strong>Ganache paste</strong></p>
+<table class="ing-table">
+<tr><td>Dark compound, finely chopped</td><td>400 g</td></tr>
+<tr><td>Fresh cream</td><td>240 g</td></tr>
+<tr><td>Dutch cocoa</td><td>30 g</td></tr>
+<tr><td>Cocoa butter</td><td>20 g</td></tr>
+<tr><td>Whole milk powder</td><td>20 g</td></tr>
+<tr><td>Fine sea salt</td><td>5 g</td></tr>
+<tr><td>Vanilla powder</td><td>5 g</td></tr>
+</table>
+<p><strong>To serve (per cup)</strong></p>
+<table class="ing-table">
+<tr><td>Ganache paste</td><td>90 g</td></tr>
+<tr><td>Hot milk</td><td>180 ml</td></tr>
+<tr><td>Whipped cream, to finish</td><td>spray</td></tr>
+<tr><td>Dark chocolate chips, to finish</td><td>sprinkle</td></tr>
+</table>
+<h4>Method</h4>
+<ol>
+<li><strong>Build the bowl.</strong> Put the chopped compound, cocoa butter, cocoa, milk powder and salt in a bowl.</li>
+<li><strong>Pour the cream.</strong> Heat the fresh cream to 80&deg;C, steaming not boiling. Pour over, rest 2 minutes, then stir from the centre in small circles until glossy. Add the vanilla.</li>
+<li><strong>Jar it.</strong> Cool 30 minutes, then jar it. It thickens to a soft, spoonable paste as it cools.</li>
+<li><strong>Serve.</strong> Put 90 g paste in a mug, pour 180 ml hot milk over, and whisk 20 seconds till glossy.</li>
+<li><strong>Finish.</strong> Spray whipped cream on top and sprinkle dark chocolate chips over the cream.</li>
+</ol>
+<h4>Professional pastry notes</h4>
+<ul>
+<li><strong>Steam, never boil:</strong> heat the cream to 80&deg;C, steaming not boiling. Boiling cream can split the ganache and dull the shine.</li>
+<li><strong>Rest before stirring:</strong> give the hot cream 2 full minutes on the chocolate. The rest melts it gently and evenly.</li>
+<li><strong>Stir from the centre:</strong> small circles from the middle outwards bring the ganache together thick and mirror-glossy.</li>
+<li><strong>Vanilla goes in last:</strong> add it once the ganache is glossy, so its flavour stays bright.</li>
+<li><strong>Scoop it soft:</strong> take the jar out of the fridge 15 minutes before scooping so the paste is soft and melts cleanly into the hot milk.</li>
+<li><strong>Whisk till glossy:</strong> 20 seconds of whisking is what makes it pour like silk. Stop as soon as it shines.</li>
+</ul>
+<h4>Storage and serving</h4>
+<ul>
+<li>Keep the paste in the fridge and use within 2 weeks.</li>
+<li>Take it out 15 minutes before scooping so it is soft.</li>
+<li><strong>Allergen note:</strong> contains dairy.</li>
+</ul>
+<p class="rsign">Curly Chef standard: eggless &middot; ganache &middot; hot chocolate</p>
+<p style="margin-top:16px"><a class="button secondary" href="assets/recipes/ganache-hot-chocolate.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+</div>
+      </article>
+    </template>
+
     <template id="recipe-template-recipe-eggless-red-velvet-brownies-cream-cheese-swirl">
       <article class="recipe-page">
         <header class="recipe-page-hero">
