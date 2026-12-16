@@ -734,6 +734,33 @@ html,body{overflow-x:clip}
       </div>
     </section>
 
+    <section class="feature book" id="bundle">
+      <style>
+        .bundle-covers { position:relative; min-height:min(78vh,760px); }
+        .bundle-cover { position:absolute; top:50%; width:46%; box-shadow:0 35px 80px rgba(24,28,20,.32); }
+        .bundle-cover:nth-child(1) { left:0; transform:translateY(-50%) rotate(-5deg); }
+        .bundle-cover:nth-child(2) { left:27%; z-index:2; transform:translateY(-50%); }
+        .bundle-cover:nth-child(3) { left:54%; transform:translateY(-50%) rotate(5deg); }
+        @media (max-width:900px) { .bundle-covers { min-height:520px; } }
+        @media (max-width:600px) { .bundle-covers { min-height:430px; } }
+      </style>
+      <div class="feature-copy reveal">
+        <p class="eyebrow">The bundle</p>
+        <h2>All 3 Books</h2>
+        <p>Get all three PDF ebooks together: <em>The Art of Eggless Pâtisserie</em>, <em>The Oven Doesn’t Lie</em> and <em>Classic Sourdough &amp; Breads</em>.</p>
+        <p><strong>₹1,799</strong> for all 3 ebooks — instead of ₹2,797 bought separately. You save ₹998.</p>
+        <div class="meta"><span>3 PDF ebooks</span><span>India</span></div>
+        <div class="button-row" aria-label="Buy all 3 ebooks bundle">
+          <a class="button" href="https://rzp.io/rzp/KquXWEM" target="_blank" rel="noopener">Get all 3 ebooks <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="book-visual bundle-covers reveal" aria-hidden="true">
+        <img class="bundle-cover" src="assets/images/img-01.jpg" alt="">
+        <img class="bundle-cover" src="assets/images/the-oven-doesnt-lie-cover.jpg" alt="">
+        <img class="bundle-cover" src="assets/images/sourdough-guide-cover-page-v2.jpg" alt="">
+      </div>
+    </section>
+
     <dialog class="sample-reader" id="sampleReader" aria-label="The Art of Eggless Pâtisserie sample reader">
       <div class="sample-reader-shell">
         <header class="sample-reader-head">
