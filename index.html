@@ -519,6 +519,7 @@ html,body{overflow-x:clip}
 
 
     /* Per-recipe jewel-tone accents */
+    #recipe-eggless-apple-pie { --accent:#7a3b12; --accent-soft:#f7ead9; }
     #recipe-eggless-brown-butter-cake { --accent:#6b3a12; --accent-soft:#f7ead9; }
     #recipe-eggless-chocolate-lava-dome { --accent:#3a1608; --accent-soft:#f7e8dc; }
     #recipe-eggless-biscoff-cheesecake { --accent:#8a4b16; --accent-soft:#f7ead9; }
@@ -878,6 +879,14 @@ html,body{overflow-x:clip}
       </figure>
       <div class="recipe-grid" aria-label="All recipes">
         <figure class="recipe-card reveal">
+          <div class="recipe-image"><img src="assets/images/recipe-eggless-apple-pie.jpg" alt="Eggless apple pie — golden lattice crust with a slice being lifted, glossy cinnamon apple filling inside, black nitrile gloves, dark stone"></div>
+          <figcaption><small>Eggless &middot; Apple Pie &middot; Lattice &middot; Developed recipe</small><h3>Eggless Apple Pie</h3><span class="read-label">Read full recipe</span></figcaption>
+          <button class="recipe-hit" type="button" data-recipe="recipe-eggless-apple-pie" aria-haspopup="dialog"><span class="sr-only">Open the Eggless Apple Pie recipe</span></button>
+        </figure>
+
+
+
+        <figure class="recipe-card reveal">
           <div class="recipe-image"><img src="assets/images/recipe-eggless-brown-butter-cake.jpg" alt="Eggless brown butter cake — warm golden cake with salted caramel pouring over it, vanilla ice cream quenelle, cacao nibs and a crisp tuile on a dark plate"></div>
           <figcaption><small>Eggless &middot; Brown Butter &middot; Salted Caramel &middot; Developed recipe</small><h3>Eggless Brown Butter Cake with Salted Caramel</h3><span class="read-label">Read full recipe</span></figcaption>
           <button class="recipe-hit" type="button" data-recipe="recipe-eggless-brown-butter-cake" aria-haspopup="dialog"><span class="sr-only">Open the Eggless Brown Butter Cake with Salted Caramel recipe</span></button>
@@ -1218,6 +1227,11 @@ html,body{overflow-x:clip}
           </div>
           <div class="recipe-archive-grid">
             <article class="archive-recipe">
+              <img src="assets/images/recipe-eggless-apple-pie.jpg" alt="Eggless apple pie — golden lattice crust with a slice being lifted, glossy cinnamon apple filling inside, black nitrile gloves, dark stone">
+              <div class="archive-recipe-copy"><small>Eggless &middot; Apple Pie &middot; Lattice &middot; Developed recipe</small><h3>Eggless Apple Pie</h3><span>Read full recipe</span></div>
+              <button class="recipe-hit" type="button" data-recipe="recipe-eggless-apple-pie"><span class="sr-only">Open the Eggless Apple Pie recipe</span></button>
+            </article>
+            <article class="archive-recipe">
               <img src="assets/images/recipe-eggless-brown-butter-cake.jpg" alt="Eggless brown butter cake — warm golden cake with salted caramel pouring over it, vanilla ice cream quenelle, cacao nibs and a crisp tuile on a dark plate">
               <div class="archive-recipe-copy"><small>Eggless &middot; Brown Butter &middot; Salted Caramel &middot; Developed recipe</small><h3>Eggless Brown Butter Cake with Salted Caramel</h3><span>Read full recipe</span></div>
               <button class="recipe-hit" type="button" data-recipe="recipe-eggless-brown-butter-cake"><span class="sr-only">Open the Eggless Brown Butter Cake with Salted Caramel recipe</span></button>
@@ -1516,6 +1530,73 @@ html,body{overflow-x:clip}
         <div id="recipeReaderContent"></div>
       </div>
     </dialog>
+    <template id="recipe-template-recipe-eggless-apple-pie">
+      <article class="recipe-page">
+        <header class="recipe-page-hero">
+          <div><small>Eggless &middot; Apple Pie &middot; Lattice</small><h2>Eggless Apple Pie</h2><p>Golden lattice. Cinnamon apples.</p></div>
+        </header>
+        <div class="recipe-sheet" id="recipe-eggless-apple-pie">
+<div class="rkicker">New recipe</div>
+<h3>Eggless Apple Pie</h3>
+<p class="rtag">Classic lattice apple pie, completely eggless — flaky butter pastry, cinnamon apple filling, milk wash instead of egg.</p>
+<p><strong>Developed recipe &mdash; not yet test-baked.</strong></p>
+<div class="recipe-spec">
+<div><strong>Yield</strong>8 slices</div>
+<div><strong>Bake</strong>190&deg;C, then 175&deg;C</div>
+<div><strong>Dish</strong>23 cm pie dish</div>
+<div><strong>Cool</strong>At least 2 hours</div>
+</div>
+<h4>Ingredients</h4>
+<table class="ing-table">
+<tr><td>Refined flour (pastry)</td><td>300 g</td></tr>
+<tr><td>Cold unsalted butter, cubed (pastry)</td><td>170 g</td></tr>
+<tr><td>Castor sugar (pastry)</td><td>30 g</td></tr>
+<tr><td>Fine salt (pastry)</td><td>3 g</td></tr>
+<tr><td>Ice-cold water</td><td>70–90 ml</td></tr>
+<tr><td>Apples, peeled and sliced thin (filling)</td><td>900 g</td></tr>
+<tr><td>Brown sugar (filling)</td><td>120 g</td></tr>
+<tr><td>Castor sugar (filling)</td><td>50 g</td></tr>
+<tr><td>Cornflour (filling)</td><td>25 g</td></tr>
+<tr><td>Ground cinnamon</td><td>6 g</td></tr>
+<tr><td>Ground nutmeg</td><td>1 g</td></tr>
+<tr><td>Lemon juice</td><td>15 ml</td></tr>
+<tr><td>Vanilla extract</td><td>5 ml</td></tr>
+<tr><td>Fine salt (filling)</td><td>2 g</td></tr>
+<tr><td>Unsalted butter, cubed (filling)</td><td>30 g</td></tr>
+<tr><td>Milk, for brushing (no egg wash)</td><td>30 ml</td></tr>
+<tr><td>Demerara sugar, for sprinkling</td><td>15 g</td></tr>
+</table>
+<h4>Method</h4>
+<ol>
+<li><strong>Pastry.</strong> Rub the cold butter into the flour, castor sugar and salt till coarse crumbs with pea-size butter pieces. Add ice-cold water a little at a time, just till it holds. Do not knead.</li>
+<li><strong>Chill.</strong> Divide into two discs, wrap and chill at least 1 hour.</li>
+<li><strong>Filling.</strong> Toss the apple slices with brown sugar, castor sugar, cornflour, cinnamon, nutmeg, lemon juice, vanilla and salt. Rest 20 minutes.</li>
+<li><strong>Line.</strong> Roll the larger disc and line a 23 cm pie dish. Chill 20 minutes. Blind bake with baking beans at 190&deg;C for 15 minutes, remove beans and bake 5 minutes more.</li>
+<li><strong>Fill.</strong> Fill with the apples and their juices, dot with the 30 g butter.</li>
+<li><strong>Lattice.</strong> Roll the second disc, cut strips and weave a lattice over the top. Trim, crimp the edge, brush with milk and sprinkle demerara sugar. No egg wash.</li>
+<li><strong>Bake.</strong> Bake at 190&deg;C for 20 minutes, then 175&deg;C for 30–35 minutes, till the lattice is deep golden and the filling bubbles thickly in the centre.</li>
+<li><strong>Cool.</strong> Cool at least 2 hours before slicing, so the filling sets clean.</li>
+</ol>
+<h4>Professional pastry notes</h4>
+<ul>
+<li><strong>Cold butter, cold water:</strong> warm pastry turns tough and shrinks.</li>
+<li><strong>Slice thin and even:</strong> thick uneven apples stay hard while thin ones collapse.</li>
+<li><strong>Bubbling centre:</strong> if the centre is not bubbling thickly, the cornflour has not set — give it more time.</li>
+<li><strong>Milk, not egg:</strong> milk wash plus demerara gives the golden, crisp lattice without egg.</li>
+</ul>
+<h4>Storage and serving</h4>
+<ul>
+<li>Best the day it is baked; keeps 2 days at room temperature, covered. Re-warm slices briefly before serving.</li>
+<li><strong>Allergen note:</strong> contains dairy and gluten.</li>
+</ul>
+<p class="rsign">Curly Chef standard: eggless &middot; apple pie &middot; lattice</p>
+<p style="margin-top:16px"><a class="button secondary" href="assets/recipes/eggless-apple-pie.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+</div>
+      </article>
+    </template>
+
+
+
     <template id="recipe-template-recipe-eggless-brown-butter-cake">
       <article class="recipe-page">
         <header class="recipe-page-hero">
